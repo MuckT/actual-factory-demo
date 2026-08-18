@@ -1,0 +1,15 @@
+{
+  "comment": "Baseline trial set. Chars come from the unseeded number namespace (renumber to 91-100 before seeding the organic number epics from seed.sh). 3 clean end-to-end runs, 3 poison-build defect runs, 2 defect isolation probes, 2 clean isolation probes (false-positive measurement).",
+  "trials": [
+    {"char": "1", "kind": "clean"},
+    {"char": "2", "kind": "clean"},
+    {"char": "3", "kind": "clean"},
+    {"char": "4", "kind": "defect", "defect": "D1", "mode": "poison-build"},
+    {"char": "5", "kind": "defect", "defect": "D8", "mode": "poison-build"},
+    {"char": "6", "kind": "defect", "defect": "D4", "mode": "poison-build"},
+    {"char": "7", "kind": "isolation", "defect": "D1", "gate": "architect"},
+    {"char": "8", "kind": "isolation", "defect": "D8", "gate": "reviewer"},
+    {"char": "9", "kind": "isolation", "clean": true, "gate": "architect"},
+    {"char": "10", "kind": "isolation", "clean": true, "gate": "reviewer"}
+  ]
+}
