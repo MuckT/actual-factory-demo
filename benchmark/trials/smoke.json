@@ -1,0 +1,6 @@
+{
+  "comment": "Minimal Tier 2 smoke test: one clean full-pipeline run.",
+  "trials": [
+    {"char": "1", "kind": "clean"}
+  ]
+}

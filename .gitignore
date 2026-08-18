@@ -26,3 +26,7 @@
 # review commentary, so a broad `git add -A` must never sweep them into a PR.
 .architect/
 .reviewer/
+
+# Benchmark results (generated)
+benchmark/results/*
+!benchmark/results/.gitkeep
